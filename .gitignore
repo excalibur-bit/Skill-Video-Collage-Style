@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+fonts/
+atlas_cache/
+out/
+vo.mp3
+vo.wav
+timing.json
+.DS_Store
